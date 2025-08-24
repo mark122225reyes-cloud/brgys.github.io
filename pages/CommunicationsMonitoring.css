@@ -1,0 +1,66 @@
+/* ---------- Communications Monitoring extras ---------- */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -6px 0 6px auto;
+}
+
+.search-wrap {
+  position: relative;
+  width: 300px;
+}
+.search-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn-ghost.small {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-ghost.small:hover { background: #f6f6f6; }
+
+.row-actions {
+  display: flex;
+  gap: 6px;
+}
+button.xs {
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+button.xs:hover { background: #f3f3f3; }
+button.xs.danger { border-color: #f1c4c4; }
+button.xs.danger:hover { background: #ffe8e8; }
+
+/* Print only the modal content */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .modal-print-area, .modal-print-area * {
+    visibility: visible !important;
+  }
+  .modal-print-area {
+    position: fixed;
+    inset: 0;
+    box-shadow: none !important;
+    width: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .toolbar .btn-ghost,
+  .row-actions button {
+    display: none !important;
+  }
+}

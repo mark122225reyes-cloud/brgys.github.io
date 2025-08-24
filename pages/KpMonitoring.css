@@ -1,0 +1,42 @@
+.kp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.kp-form h2 {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #444;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.print-btn {
+  margin-top: 20px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.print-btn:hover {
+  background-color: #145ca4;
+}

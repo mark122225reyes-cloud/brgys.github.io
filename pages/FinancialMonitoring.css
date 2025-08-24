@@ -1,0 +1,335 @@
+/* === ROOT LAYOUT === */
+.app-root {
+  display: flex;
+  height: 100vh;
+  background: #f5f7fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === MAIN PANEL === */
+.main-panel {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* === MAIN CARD === */
+.main-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.main-card h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* === CATEGORY GRID === */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.category-card {
+  background: #fefefe;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.category-card:hover {
+  background: #f0f6ff;
+  transform: translateY(-5px);
+}
+
+.category-label {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.category-title {
+  font-size: 1.4rem;
+  margin: 8px 0;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.category-link {
+  font-size: 0.95rem;
+  color: #007bff;
+  font-weight: 500;
+}
+
+/* === MODAL FULLSCREEN === */
+.modal-fullscreen {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.modal-header h2 {
+  font-size: 1.6rem;
+  color: #2c3e50;
+}
+
+.modal-header button {
+  background: #ff4d4d;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.modal-header button:hover {
+  background: #e60000;
+}
+
+/* === TOOLBAR === */
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.toolbar button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #007bff;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.toolbar button:hover {
+  background: #0056b3;
+}
+
+/* === DATA TABLE === */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 0.95rem;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.data-table th {
+  background: #007bff;
+  color: white;
+  text-align: left;
+  padding: 12px;
+}
+
+.data-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.data-table tr:hover {
+  background: #f8faff;
+}
+
+.data-table button {
+  margin-right: 6px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.data-table button:first-of-type {
+  background: #ffc107;
+  color: #333;
+}
+
+.data-table button:last-of-type {
+  background: #dc3545;
+  color: white;
+}
+
+/* === FORM MODAL === */
+.form-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.form-container h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  color: #2c3e50;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.form-actions button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-actions button:first-child {
+  background: #28a745;
+  color: white;
+}
+
+.form-actions button:last-child {
+  background: #6c757d;
+  color: white;
+}
+
+/* === PURCHASE ORDER === */
+.purchase-order-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.purchase-order-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.purchase-order-card h1 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.po-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.po-supplier {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.po-summary {
+  margin-top: 15px;
+  text-align: right;
+  font-size: 1.05rem;
+}
+
+.po-summary h2 {
+  margin-top: 8px;
+  color: #2c3e50;
+}
+
+.po-footer {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.actions button:first-child {
+  background: #ffc107;
+  color: #333;
+}
+
+.actions button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+/* === ITEM FORM === */
+.po-item-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.po-item-form input {
+  flex: 1;
+}
+
+.po-item-form button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
